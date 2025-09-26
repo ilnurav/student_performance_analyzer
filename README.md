@@ -6,7 +6,7 @@
 
 1.  Клонируйте репозиторий:
     ```bash
-    git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+    git clone https://github.com/ilnurav/student_performance_analyzer.git
     cd student_performance_analyzer
     ```
 2.  Создайте виртуальное окружение (рекомендуется):
